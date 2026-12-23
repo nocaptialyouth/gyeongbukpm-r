@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gyeongbuk-rehab.vercel.app/sitemap.xml
+Sitemap: https://gyeongbukpm-r.vercel.app/sitemap.xml
