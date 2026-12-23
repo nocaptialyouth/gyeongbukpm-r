@@ -18,7 +18,8 @@ window.REHAB_DATA = [
         "phone": "053-230-8800",
         "sources": "http://grrh.or.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "경북 유일의 권역재활병원. 보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 간호간병통합서비스 제공."
+        "notes": "경북 유일의 권역재활병원. 보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 간호간병통합서비스 제공.",
+        "category": "회복기 지정"
     },
     {
         "id": "2",
@@ -39,7 +40,8 @@ window.REHAB_DATA = [
         "phone": "054-710-6000",
         "sources": "http://kabul.co.kr/",
         "verification": "보건복지부/HIRA/공단 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 재활인증기관."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관 (2026.03 ~ 2029.02). 근로복지공단 산재 재활인증기관.",
+        "category": "회복기 지정"
     },
     {
         "id": "3",
@@ -60,12 +62,13 @@ window.REHAB_DATA = [
         "phone": "054-452-9000",
         "sources": "https://www.hira.or.kr",
         "verification": "보건복지부/HIRA 확인",
-        "notes": "의료법인 승미의료재단 구미으뜸재활병원. 보건복지부 지정 제3기 회복기 재활의료기관."
+        "notes": "의료법인 승미의료재단 구미으뜸재활병원. 보건복지부 지정 제3기 회복기 재활의료기관.",
+        "category": "회복기 지정"
     },
     {
         "id": "4",
         "district": "영주시",
-        "name": "더명품재활병원",
+        "name": "의료법인 영주의료재단 더명품재활병원",
         "type": "병원",
         "inclusion": "회복기 지정 핵심",
         "rehabDept": "있음",
@@ -78,10 +81,11 @@ window.REHAB_DATA = [
         "autoInsurance": "가능",
         "dayRehab": "확인필요",
         "address": "경상북도 영주시 반지미로 265 (가흥동)",
-        "phone": "054-633-3300",
+        "phone": "054-639-1814",
         "sources": "http://myeongpum.co.kr/",
         "verification": "보건복지부/HIRA 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 경북 북부 지역 거점 재활병원."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관(지정 명단상 명칭: 명품회복병원). 경북 북부 지역 재활병원.",
+        "category": "회복기 지정"
     },
     {
         "id": "5",
@@ -102,7 +106,8 @@ window.REHAB_DATA = [
         "phone": "054-851-1071",
         "sources": "https://www.hira.or.kr",
         "verification": "보건복지부/HIRA 확인",
-        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 신체억제 없는 존엄케어 지향."
+        "notes": "보건복지부 지정 제3기 회복기 재활의료기관. 신체억제 없는 존엄케어 지향.",
+        "category": "회복기 지정"
     },
     {
         "id": "6",
@@ -123,7 +128,8 @@ window.REHAB_DATA = [
         "phone": "054-717-6000",
         "sources": "https://www.comwel.or.kr/",
         "verification": "근로복지공단 공식 확인",
-        "notes": "2025년 4월 개원한 공단 직영 외래 재활 특화 기관. 1:1 개인별 맞춤 치료 및 직업 복귀 평가."
+        "notes": "2025년 4월 개원한 공단 직영 외래 재활 특화 기관. 1:1 개인별 맞춤 치료 및 직업 복귀 평가.",
+        "category": "의원"
     },
     {
         "id": "7",
@@ -144,7 +150,8 @@ window.REHAB_DATA = [
         "phone": "054-289-9000",
         "sources": "http://www.pssh.kr/",
         "verification": "HIRA/공단 확인",
-        "notes": "보건복지부 지정 뇌혈관 전문병원. 급성기 뇌졸중 치료 후 조기 재활 연계 강점."
+        "notes": "보건복지부 지정 뇌혈관 전문병원. 급성기 뇌졸중 치료 후 조기 재활 연계 강점.",
+        "category": "비회복기 병원"
     },
     {
         "id": "8",
@@ -165,7 +172,8 @@ window.REHAB_DATA = [
         "phone": "054-283-0815",
         "sources": "http://smrm.co.kr/",
         "verification": "HIRA/공단 확인",
-        "notes": "포항 내 대표적인 재활 특화 병원. 산재보험 재활인증기관."
+        "notes": "포항 내 대표적인 재활 특화 병원. 산재보험 재활인증기관.",
+        "category": "비회복기 병원"
     },
     {
         "id": "9",
@@ -186,7 +194,8 @@ window.REHAB_DATA = [
         "phone": "054-245-6200",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "지역 최대 규모의 재활 인프라. 소아재활치료실 및 수중재활치료풀 보유."
+        "notes": "지역 최대 규모의 재활 인프라. 소아재활치료실 및 수중재활치료풀 보유.",
+        "category": "요양병원"
     },
     {
         "id": "10",
@@ -207,7 +216,8 @@ window.REHAB_DATA = [
         "phone": "054-274-0961",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "포항 지역 대표 종합병원. 재활의학과 진료 및 입원 연계."
+        "notes": "포항 지역 대표 종합병원. 재활의학과 진료 및 입원 연계.",
+        "category": "비회복기 병원"
     },
     {
         "id": "11",
@@ -228,7 +238,8 @@ window.REHAB_DATA = [
         "phone": "054-272-0012",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "종합병원 재활의학과 운영. 급성기 이후 포괄적 재활 치료 제공."
+        "notes": "종합병원 재활의학과 운영. 급성기 이후 포괄적 재활 치료 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "12",
@@ -249,7 +260,8 @@ window.REHAB_DATA = [
         "phone": "054-247-0551",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "경상북도립 포항의료원. 지역 공공보건의료 거점 병원으로 재활의학과 진료."
+        "notes": "경상북도립 포항의료원. 지역 공공보건의료 거점 병원으로 재활의학과 진료.",
+        "category": "비회복기 병원"
     },
     {
         "id": "13",
@@ -270,7 +282,8 @@ window.REHAB_DATA = [
         "phone": "054-250-2500",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "1:1 맞춤 재활치료 중심 요양병원. 운동치료 및 작업치료 제공."
+        "notes": "1:1 맞춤 재활치료 중심 요양병원. 운동치료 및 작업치료 제공.",
+        "category": "요양병원"
     },
     {
         "id": "14",
@@ -291,7 +304,8 @@ window.REHAB_DATA = [
         "phone": "054-262-6000",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "양·한방 협진 시스템을 통한 재활 및 만성기 환자 케어."
+        "notes": "양·한방 협진 시스템을 통한 재활 및 만성기 환자 케어.",
+        "category": "요양병원"
     },
     {
         "id": "15",
@@ -312,7 +326,8 @@ window.REHAB_DATA = [
         "phone": "054-770-8000",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "경주 유일의 대학병원 재활의학과. 다학제 협진 및 포괄적 재활 치료 강점."
+        "notes": "경주 유일의 대학병원 재활의학과. 다학제 협진 및 포괄적 재활 치료 강점.",
+        "category": "비회복기 병원"
     },
     {
         "id": "16",
@@ -333,7 +348,8 @@ window.REHAB_DATA = [
         "phone": "054-777-7277",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "경주 시내 중심가에 위치한 외래 물리치료 및 도수치료 위주의 재활의학과 의원."
+        "notes": "경주 시내 중심가에 위치한 외래 물리치료 및 도수치료 위주의 재활의학과 의원.",
+        "category": "의원"
     },
     {
         "id": "17",
@@ -354,7 +370,8 @@ window.REHAB_DATA = [
         "phone": "054-749-0002",
         "sources": "http://gyeongjunulpurn.com/",
         "verification": "HIRA/공식 확인",
-        "notes": "용강동에 위치한 재활 특화 요양병원. 체계적인 물리치료 및 작업치료 프로그램 운영."
+        "notes": "용강동에 위치한 재활 특화 요양병원. 체계적인 물리치료 및 작업치료 프로그램 운영.",
+        "category": "요양병원"
     },
     {
         "id": "18",
@@ -375,7 +392,8 @@ window.REHAB_DATA = [
         "phone": "054-743-6200",
         "sources": "http://www.kjho.co.kr/",
         "verification": "공식 확인",
-        "notes": "경주시립 공공 노인 요양병원. 치매 케어 및 만성기 장기 요양재활 중심."
+        "notes": "경주시립 공공 노인 요양병원. 치매 케어 및 만성기 장기 요양재활 중심.",
+        "category": "요양병원"
     },
     {
         "id": "19",
@@ -396,7 +414,8 @@ window.REHAB_DATA = [
         "phone": "054-420-9300",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "김천 최대 민간 종합병원. 재활의학과 전문의 진료 및 물리치료실 연동."
+        "notes": "김천 최대 민간 종합병원. 재활의학과 전문의 진료 및 물리치료실 연동.",
+        "category": "비회복기 병원"
     },
     {
         "id": "20",
@@ -417,7 +436,8 @@ window.REHAB_DATA = [
         "phone": "054-429-8114",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "경상북도립 김천의료원. 취약계층 공공재활 및 표준 재활 서비스 제공."
+        "notes": "경상북도립 김천의료원. 취약계층 공공재활 및 표준 재활 서비스 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "21",
@@ -438,7 +458,8 @@ window.REHAB_DATA = [
         "phone": "054-338-9000",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "영천영대병원. 영천 지역 거점 종합병원으로 재활의학과 진료과 활성화."
+        "notes": "영천영대병원. 영천 지역 거점 종합병원으로 재활의학과 진료과 활성화.",
+        "category": "비회복기 병원"
     },
     {
         "id": "22",
@@ -459,7 +480,8 @@ window.REHAB_DATA = [
         "phone": "054-534-3501",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "지역 공공거점 적십자병원. 재활의학과 및 진료 인프라 운영."
+        "notes": "지역 공공거점 적십자병원. 재활의학과 및 진료 인프라 운영.",
+        "category": "비회복기 병원"
     },
     {
         "id": "23",
@@ -480,7 +502,8 @@ window.REHAB_DATA = [
         "phone": "054-532-5001",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "상주성모병원 종합병원 재활의학과 진료 개별 확인 필요."
+        "notes": "상주성모병원 종합병원 재활의학과 진료 개별 확인 필요.",
+        "category": "비회복기 병원"
     },
     {
         "id": "24",
@@ -501,7 +524,8 @@ window.REHAB_DATA = [
         "phone": "054-555-2011",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "문경 지역 거점 병원. 물리치료실 및 재활의학과 진료 연동."
+        "notes": "문경 지역 거점 병원. 물리치료실 및 재활의학과 진료 연동.",
+        "category": "비회복기 병원"
     },
     {
         "id": "25",
@@ -522,7 +546,8 @@ window.REHAB_DATA = [
         "phone": "054-373-0606",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "청도군 중심 병원. 물리치료 위주 외래 진료 가능 여부 사전 확인 권장."
+        "notes": "청도군 중심 병원. 물리치료 위주 외래 진료 가능 여부 사전 확인 권장.",
+        "category": "비회복기 병원"
     },
     {
         "id": "26",
@@ -543,7 +568,8 @@ window.REHAB_DATA = [
         "phone": "054-971-1002",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "왜관읍 소재 병원. 물리치료 및 도수치료 외래 가능."
+        "notes": "왜관읍 소재 병원. 물리치료 및 도수치료 외래 가능.",
+        "category": "비회복기 병원"
     },
     {
         "id": "27",
@@ -564,7 +590,8 @@ window.REHAB_DATA = [
         "phone": "054-979-7223",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "칠곡 약목면에 위치한 요양병원. 고령 및 만성 뇌졸중 환자 물리치료 전문."
+        "notes": "칠곡 약목면에 위치한 요양병원. 고령 및 만성 뇌졸중 환자 물리치료 전문.",
+        "category": "요양병원"
     },
     {
         "id": "28",
@@ -585,7 +612,8 @@ window.REHAB_DATA = [
         "phone": "054-955-2661",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "대가야읍에 위치한 노인전문 요양재활 시설."
+        "notes": "대가야읍에 위치한 노인전문 요양재활 시설.",
+        "category": "요양병원"
     },
     {
         "id": "29",
@@ -606,7 +634,8 @@ window.REHAB_DATA = [
         "phone": "054-785-7000",
         "sources": "http://www.ujmc.or.kr/",
         "verification": "공식 홈페이지 확인",
-        "notes": "울진 및 경북 동해안 북부 지역 공공의료 거점. 재활의학과 외래 및 입원 물리치료."
+        "notes": "울진 및 경북 동해안 북부 지역 공공의료 거점. 재활의학과 외래 및 입원 물리치료.",
+        "category": "비회복기 병원"
     },
     {
         "id": "30",
@@ -627,7 +656,8 @@ window.REHAB_DATA = [
         "phone": "054-785-7000",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "울진군립 공공 요양병원. 만성기 및 노인성 질환의 장기 요양재활 전문."
+        "notes": "울진군립 공공 요양병원. 만성기 및 노인성 질환의 장기 요양재활 전문.",
+        "category": "요양병원"
     },
     {
         "id": "31",
@@ -648,7 +678,8 @@ window.REHAB_DATA = [
         "phone": "054-730-0114",
         "sources": "http://www.ydasan.co.kr/",
         "verification": "공식 홈페이지 확인",
-        "notes": "영덕 지역 아산재단 종합병원. 외래 물리치료실 운영 확인 필요."
+        "notes": "영덕 지역 아산재단 종합병원. 외래 물리치료실 운영 확인 필요.",
+        "category": "비회복기 병원"
     },
     {
         "id": "32",
@@ -669,7 +700,8 @@ window.REHAB_DATA = [
         "phone": "054-834-7400",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "의성군 공립 노인요양병원. 물리치료를 동반한 요양관리 지원."
+        "notes": "의성군 공립 노인요양병원. 물리치료를 동반한 요양관리 지원.",
+        "category": "요양병원"
     },
     {
         "id": "33",
@@ -690,7 +722,8 @@ window.REHAB_DATA = [
         "phone": "054-933-5111",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "성주읍 외곽에 위치하여 쾌적한 환경에서 만성 요양재활 수행."
+        "notes": "성주읍 외곽에 위치하여 쾌적한 환경에서 만성 요양재활 수행.",
+        "category": "요양병원"
     },
     {
         "id": "34",
@@ -711,7 +744,8 @@ window.REHAB_DATA = [
         "phone": "054-654-6611",
         "sources": "http://yckh.co.kr/",
         "verification": "공식 홈페이지 확인",
-        "notes": "예천 최대 로컬병원. 정형/재활 및 물리치료실 활성화."
+        "notes": "예천 최대 로컬병원. 정형/재활 및 물리치료실 활성화.",
+        "category": "비회복기 병원"
     },
     {
         "id": "35",
@@ -732,7 +766,8 @@ window.REHAB_DATA = [
         "phone": "054-679-1331",
         "sources": "http://gbwp.or.kr/",
         "verification": "공식 홈페이지 확인",
-        "notes": "봉화 지역 유일의 준종합급 로컬 병원. 노인 통증 물리치료실 지원."
+        "notes": "봉화 지역 유일의 준종합급 로컬 병원. 노인 통증 물리치료실 지원.",
+        "category": "비회복기 병원"
     },
     {
         "id": "36",
@@ -753,7 +788,8 @@ window.REHAB_DATA = [
         "phone": "054-870-7112",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "보건소와 병원 기능이 통합된 청송군 보건의료원. 지역 주민 대상 기본 물리치료 지원."
+        "notes": "보건소와 병원 기능이 통합된 청송군 보건의료원. 지역 주민 대상 기본 물리치료 지원.",
+        "category": "비회복기 병원"
     },
     {
         "id": "37",
@@ -774,7 +810,8 @@ window.REHAB_DATA = [
         "phone": "054-680-5151",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "의료 시설이 부족한 영양군의 보건의료원으로, 기초적인 물리치료실 기능 수행."
+        "notes": "의료 시설이 부족한 영양군의 보건의료원으로, 기초적인 물리치료실 기능 수행.",
+        "category": "비회복기 병원"
     },
     {
         "id": "38",
@@ -795,7 +832,8 @@ window.REHAB_DATA = [
         "phone": "054-790-6871",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "울릉도 내 유일의 입원/외래가 가능한 공공의료기관. 기본 관절/근골격계 물리치료실 제공."
+        "notes": "울릉도 내 유일의 입원/외래가 가능한 공공의료기관. 기본 관절/근골격계 물리치료실 제공.",
+        "category": "비회복기 병원"
     },
     {
         "id": "39",
@@ -816,7 +854,8 @@ window.REHAB_DATA = [
         "phone": "053-812-7582",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "경산시립노인전문요양병원. 치매 케어 및 만성기 노인성 질환 요양재활 위주."
+        "notes": "경산시립노인전문요양병원. 치매 케어 및 만성기 노인성 질환 요양재활 위주.",
+        "category": "요양병원"
     },
     {
         "id": "40",
@@ -837,6 +876,7 @@ window.REHAB_DATA = [
         "phone": "054-440-1000",
         "sources": "https://www.hira.or.kr",
         "verification": "HIRA 확인",
-        "notes": "구미시립노인전문요양병원. 쾌적한 자연환경 속 노인성 마비 및 장기 요양재활 중심."
+        "notes": "구미시립노인전문요양병원. 쾌적한 자연환경 속 노인성 마비 및 장기 요양재활 중심.",
+        "category": "요양병원"
     }
 ];
