@@ -31,5 +31,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/guide-golden-time.html",
+      "destination": "/designated.html",
+      "permanent": true
+    },
+    {
+      "source": "/guide-cost-saving.html",
+      "destination": "/support.html",
+      "permanent": true
+    }
   ]
 }

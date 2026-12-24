@@ -14,15 +14,16 @@
 
 ## 페이지
 
+- [회복기 지정병원 5곳](https://gyeongbukpm-r.vercel.app/designated.html)
+- [시·군별 기관](https://gyeongbukpm-r.vercel.app/guide-districts.html)
+- [공공 지원 안내](https://gyeongbukpm-r.vercel.app/support.html)
+- [자료 확인 방법](https://gyeongbukpm-r.vercel.app/method.html)
 - [기관 검색 (첫 화면)](https://gyeongbukpm-r.vercel.app/)
 - [서비스 소개](https://gyeongbukpm-r.vercel.app/about.html)
 - [개인정보처리방침](https://gyeongbukpm-r.vercel.app/privacy.html)
 - [면책 고지](https://gyeongbukpm-r.vercel.app/disclaimer.html)
 - [이용약관](https://gyeongbukpm-r.vercel.app/terms.html)
 - [문의](https://gyeongbukpm-r.vercel.app/contact.html)
-- [회복기 입원 기한 안내](https://gyeongbukpm-r.vercel.app/guide-golden-time.html)
-- [의료비 부담 줄이는 제도 안내](https://gyeongbukpm-r.vercel.app/guide-cost-saving.html)
-- [지역별 기관 안내](https://gyeongbukpm-r.vercel.app/guide-districts.html)
 
 ## 관련 사이트
 
